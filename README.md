@@ -30,7 +30,7 @@ the format, check, test, clippy, and rustdoc gates on every push and pull reques
 On Windows, run the `cargo` commands directly from the table above.
 
 CI (`.github/workflows/ci.yml`) checks out the pinned public `derohe-rs`
-revision into `./derohe-rs` before Cargo runs — no credentials needed.
+revision beside this repository before Cargo runs — no credentials needed.
 
 ## Security boundary
 
