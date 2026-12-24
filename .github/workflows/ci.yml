@@ -11,6 +11,8 @@ permissions:
 jobs:
   verify:
     runs-on: [self-hosted, linux, "5080"]
+    env:
+      RUSTUP_TOOLCHAIN: stable # other runners share this rustup and change its default
     # dero-rs reads ../derohe-rs/crypto, so both repositories sit side by side in
     # the workspace, laid out as the README asks for.
     defaults:
