@@ -48,7 +48,8 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-cargo-
       - name: Format
-        run: cargo fmt --all -- --check
+        # Not --all: that would also check derohe-rs, a path dependency.
+        run: cargo fmt -- --check
       - name: Check
         run: cargo check --workspace --all-targets
       - name: Test
