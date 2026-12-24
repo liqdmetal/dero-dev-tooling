@@ -17,6 +17,11 @@ jobs:
       run:
         working-directory: dero-dev-tooling
     steps:
+      # The runner keeps its workspace between runs. A Cargo.toml left in the parent
+      # folder by an older layout would be taken for derohe-rs's workspace root.
+      - name: Remove leftovers beside the two checkouts
+        working-directory: ${{ github.workspace }}
+        run: find . -mindepth 1 -maxdepth 1 ! -name dero-dev-tooling ! -name derohe-rs -exec rm -rf {} +
       - name: Check out
         uses: actions/checkout@v4
         with:
