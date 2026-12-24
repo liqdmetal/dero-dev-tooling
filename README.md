@@ -18,7 +18,7 @@ The thesis: DERO's dev-tooling is thin, and `derohe-rs` is the rarest asset in t
 ```bash
 cargo build --workspace --all-targets
 cargo test --workspace --all-targets
-cargo fmt --all -- --check
+cargo fmt -- --check
 cargo clippy --workspace --all-targets -- -D warnings
 cargo doc --workspace --all-features --no-deps
 cargo run -p tela-toolkit -- --name demo   # scaffold a TELA dApp

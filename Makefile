@@ -1,10 +1,10 @@
 .PHONY: fmt fmt-check check test clippy doc build ci
 
 fmt:
-	cargo fmt --all
+	cargo fmt
 
 fmt-check:
-	cargo fmt --all -- --check
+	cargo fmt -- --check
 
 check:
 	cargo check --workspace --all-targets
